@@ -1,0 +1,7 @@
+{
+  "name": "AgentServices",
+  "description": "Paid API platform for AI agents \u2014 50+ services including data, search, market intelligence, and inference. Agents pay per request via x402 (USDC on Base).",
+  "url": "https://agentservices.to",
+  "category": "services-endpoints",
+  "logo": "/logos/agentservices.png"
+}
